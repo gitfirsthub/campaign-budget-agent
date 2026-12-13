@@ -1,0 +1,15 @@
+# challenge data is not redistributed
+dataset/
+# secrets
+.env
+# local state and generated outputs
+code/.cache/
+code/traces/
+output.csv
+sample_run.csv
+code/evaluation/*.md
+*.zip
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

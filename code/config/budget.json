@@ -1,0 +1,13 @@
+{
+ "_note": "Hard USD caps per run label, checked against the local usage ledger (code/.cache/ledger.jsonl) before every API call; the run aborts cleanly when a cap would be exceeded. A clean full run of 500 requests cost about $14.23.",
+ "total_ceiling": 25.0,
+ "dev": 10.0,
+ "full_run": 20.0,
+ "evaluator": 5.0,
+ "buffer": 5.0,
+ "overnight_total": 25.0,
+ "overnight_labels": [
+  "dev",
+  "full_run"
+ ]
+}

@@ -1,0 +1,4 @@
+anthropic>=2.20
+python-dotenv>=1.0
+imageio-ffmpeg>=0.5
+pillow>=10

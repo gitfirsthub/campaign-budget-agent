@@ -1,0 +1,164 @@
+{
+ "seed": 7,
+ "n": 56,
+ "families": {
+  "ab_confound": [
+   "case_123",
+   "case_378",
+   "case_613",
+   "case_166"
+  ],
+  "ab_pooling": [
+   "case_565",
+   "case_58",
+   "case_355",
+   "case_541"
+  ],
+  "at_least_n": [
+   "case_535",
+   "case_555",
+   "case_43",
+   "case_139"
+  ],
+  "conditional_limit": [
+   "case_397",
+   "case_86",
+   "case_435",
+   "case_391"
+  ],
+  "label_required": [
+   "case_276",
+   "case_581",
+   "case_157",
+   "case_171"
+  ],
+  "language": [
+   "case_455",
+   "case_388",
+   "case_640",
+   "case_641"
+  ],
+  "max_confirmed": [
+   "case_308",
+   "case_197",
+   "case_132",
+   "case_466"
+  ],
+  "net_value": [
+   "case_151",
+   "case_243",
+   "case_346",
+   "case_458"
+  ],
+  "pilot_verify": [
+   "case_394",
+   "case_249",
+   "case_305",
+   "case_409"
+  ],
+  "planning_deck": [
+   "case_330",
+   "case_334",
+   "case_212",
+   "case_591"
+  ],
+  "priced_test": [
+   "case_121",
+   "case_414",
+   "case_153",
+   "case_182"
+  ],
+  "reference_extract": [
+   "case_72",
+   "case_160",
+   "case_176",
+   "case_198"
+  ],
+  "shared_cap": [
+   "case_375",
+   "case_332",
+   "case_383",
+   "case_207"
+  ],
+  "zero_count_test": [
+   "case_260",
+   "case_55",
+   "case_263",
+   "case_109"
+  ]
+ },
+ "family_sizes": {
+  "net_value": 52,
+  "planning_deck": 34,
+  "at_least_n": 50,
+  "reference_extract": 57,
+  "ab_pooling": 14,
+  "max_confirmed": 30,
+  "zero_count_test": 20,
+  "label_required": 20,
+  "pilot_verify": 30,
+  "conditional_limit": 27,
+  "ab_confound": 16,
+  "shared_cap": 18,
+  "priced_test": 14,
+  "language": 4
+ },
+ "cases": [
+  "case_123",
+  "case_378",
+  "case_613",
+  "case_166",
+  "case_565",
+  "case_58",
+  "case_355",
+  "case_541",
+  "case_535",
+  "case_555",
+  "case_43",
+  "case_139",
+  "case_397",
+  "case_86",
+  "case_435",
+  "case_391",
+  "case_276",
+  "case_581",
+  "case_157",
+  "case_171",
+  "case_455",
+  "case_388",
+  "case_640",
+  "case_641",
+  "case_308",
+  "case_197",
+  "case_132",
+  "case_466",
+  "case_151",
+  "case_243",
+  "case_346",
+  "case_458",
+  "case_394",
+  "case_249",
+  "case_305",
+  "case_409",
+  "case_330",
+  "case_334",
+  "case_212",
+  "case_591",
+  "case_121",
+  "case_414",
+  "case_153",
+  "case_182",
+  "case_72",
+  "case_160",
+  "case_176",
+  "case_198",
+  "case_375",
+  "case_332",
+  "case_383",
+  "case_207",
+  "case_260",
+  "case_55",
+  "case_263",
+  "case_109"
+ ]
+}
