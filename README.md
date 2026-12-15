@@ -2,7 +2,7 @@
 
 **An LLM agent that decides where a marketing budget goes, and an evaluator that measures how often it is wrong.**
 
-Built for HackerRank Orchestrate (December 2026), *"Are the Campaigns Working?"*. About 4,000 of roughly 60,000 participants finished; on the preliminary leaderboard this solution placed 785th.
+Built for HackerRank Orchestrate (December 2026), *"Are the Campaigns Working?"*. Final result: **909th of 4,448 finishers** (60,000+ registrants reported). Component scores: output quality (CSV) 23.1/30, code 21.3/30, interview 13.2/30, AI chat 8.7/10.
 
 The core idea: **code owns every number; Claude only makes the judgments code cannot make.** That means reading an ad's image or video against a placement rule, deciding whether an A/B arm is contaminated, and writing the plan's prose. Claude changes a decision only through small, validated *directives*. The engine then re-solves, and every change is logged per case.
 
@@ -94,5 +94,7 @@ docs/DECISIONS.md      decision log with reasons and measured effects
 ```
 
 Models: Claude Haiku 5.5 and Claude Sonnet 5.5 via the Anthropic API. Built with Claude Code.
+
+Licensed under the MIT License (see `LICENSE`).
 
 *Not affiliated with or endorsed by HackerRank. The challenge data and media are not redistributed here.*
